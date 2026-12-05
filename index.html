@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101615" />
+    <title>Auralith Bit - Fortune Teller</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="space-bg" aria-hidden="true">
+      <div class="grid"></div>
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+    </div>
+
+    <header class="topbar">
+      <button class="brand" id="brandBtn" aria-label="Return to welcome">
+        <img class="brand-mark" src="Logo.png" alt="Auralith Bit logo" />
+        <span><strong>AURALITH</strong> BIT</span>
+      </button>
+      <div class="top-actions">
+        <button class="icon-btn" id="themeBtn" title="Switch theme" aria-label="Switch theme"></button>
+        <button class="icon-btn" id="hallBtn" title="Hall of Fame" aria-label="Hall of Fame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 17l-2-9 6 4 2-7 2 7 6-4-2 9H6Z"/></svg></button>
+        <button class="icon-btn" id="soundBtn" title="Toggle sound" aria-label="Toggle sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Zm5 4c1.2 1.7 1.2 4.3 0 6m3-9c3 3.6 3 8.4 0 12"/></svg></button>
+        <button class="icon-btn" id="fullscreenBtn" title="Fullscreen" aria-label="Fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M8 21H3v-5m13 5h5v-5"/></svg></button>
+      </div>
+    </header>
+
+    <main id="app" class="app"></main>
+
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
